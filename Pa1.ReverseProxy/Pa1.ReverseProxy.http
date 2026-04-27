@@ -1,0 +1,6 @@
+@Pa1.ReverseProxy_HostAddress = http://localhost:5001
+
+GET {{Pa1.ReverseProxy_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

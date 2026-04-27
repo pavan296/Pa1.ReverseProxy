@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "dgSpecHash": "fme0XP2tVlU=",
+  "success": true,
+  "projectFilePath": "C:\\Backend\\Personal\\Pa1.ReverseProxy\\Pa1.ReverseProxy\\Pa1.ReverseProxy.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\PavanManjunath\\.nuget\\packages\\microsoft.aspnetcore.openapi\\10.0.6\\microsoft.aspnetcore.openapi.10.0.6.nupkg.sha512",
+    "C:\\Users\\PavanManjunath\\.nuget\\packages\\microsoft.openapi\\2.0.0\\microsoft.openapi.2.0.0.nupkg.sha512",
+    "C:\\Users\\PavanManjunath\\.nuget\\packages\\system.io.hashing\\8.0.0\\system.io.hashing.8.0.0.nupkg.sha512",
+    "C:\\Users\\PavanManjunath\\.nuget\\packages\\yarp.reverseproxy\\2.3.0\\yarp.reverseproxy.2.3.0.nupkg.sha512"
+  ],
+  "logs": []
+}
